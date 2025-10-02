@@ -27,7 +27,7 @@
 
             }
             
-            // en if-sats som kollar om havewon är false och då säger den att man misslyckats
+            // en if-sats som kollar om havewon är false och då säger den att man misslyckats 
             if (!haveWon)
             {
                 Console.WriteLine("Tyvärr du lyckades inte gissa talet på fem försök");
